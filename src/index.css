@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-industrial-black: #0a0a0a;
+  --color-industrial-grey: #1f1f1f;
+  --color-industrial-steel: #4a4a4a;
+  --color-industrial-silver: #b5b8bd; /* Metallic Silver Base */
+  --color-industrial-white: #ffffff; /* Metallic Highlight */
+  --color-industrial-accent: #0066ff; /* Vibrant Blue from logo */
+  --color-industrial-muted: #888888;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-industrial-black text-industrial-silver font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight uppercase;
+    background: linear-gradient(to bottom, #ffffff 20%, #b5b8bd 80%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+.text-metallic {
+  background: linear-gradient(to bottom, #ffffff 20%, #b5b8bd 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-blue-metallic {
+  background: linear-gradient(to bottom, #3385ff 0%, #0066ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.industrial-grid {
+  background-image: radial-gradient(circle at 1px 1px, #1f1f1f 1px, transparent 0);
+  background-size: 40px 40px;
+}
